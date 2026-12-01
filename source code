@@ -1,0 +1,23 @@
+#include <iostream>
+using namespace std;
+
+class Customer {
+    int id;
+    string name, contact, license;
+
+public:
+    void registerCustomer() {
+        cout << "Enter Customer ID: ";
+        cin >> id;
+
+        cout << "Enter Name: ";
+        cin >> name;
+
+        cout << "Enter Contact: ";
+        cin >> contact;
+
+        cout << "Enter License Number: ";
+        cin >> license;
+
+        cout << "Customer Registered!\n";
+    }
